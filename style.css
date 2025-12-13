@@ -17,6 +17,10 @@ input {
 }
 
 /* bottone di conferma */
+.my-btn {
+	margin-bottom: 20px;
+}
+
 .my-margin {
 	margin: 30px 0px;
 }
