@@ -15,3 +15,8 @@
 input {
 	width: 80px !important;
 }
+
+/* bottone di conferma */
+.my-margin {
+	margin: 30px 0px;
+}
